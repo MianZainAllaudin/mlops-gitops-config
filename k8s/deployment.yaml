@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/mianzainallaudin/mlops-lab:sha-024d034
+          image: ghcr.io/mianzainallaudin/mlops-lab:sha-66deb6e
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
